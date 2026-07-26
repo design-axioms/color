@@ -4,8 +4,8 @@ domain = "color-system.localhost"
 
 [services.web]
 type = "exec"
-command = "pnpm docs:dev --port $PORT"
+command = "pnpm docs:dev --host 127.0.0.1 --port $PORT"
 
 [services.vercel-demo]
 type = "exec"
-command = "pnpm --filter vercel-demo dev --port $PORT"
+command = "pnpm --filter vercel-demo dev --host 127.0.0.1 --port $PORT"
